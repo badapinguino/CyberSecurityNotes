@@ -38,6 +38,5 @@ site:
           title: TCM Security PNPT
           path: tcm-security-pnpt
           default: true
-          draft: true
           content:
             directory: ./tcm-security-pnpt
