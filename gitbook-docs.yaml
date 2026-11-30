@@ -26,6 +26,18 @@ site:
           title: Lab Hackthebox
           path: lab-hackthebox
           default: true
-          draft: true
           content:
             directory: ./lab-hackthebox
+    - type: section
+      key: section-3
+      title: TCM Security PNPT
+      path: tcm-security-pnpt
+      children:
+        - type: space
+          key: space-3
+          title: TCM Security PNPT
+          path: tcm-security-pnpt
+          default: true
+          draft: true
+          content:
+            directory: ./tcm-security-pnpt
