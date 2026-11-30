@@ -1,2 +1,0 @@
-# Web App Security Testing
-
