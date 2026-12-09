@@ -69,3 +69,31 @@ sublist3r -d tesla.com -t 100 -v #t per threads, v per verbose ed avere i risult
 ```
 whatweb tesla.com
 ```
+
+## Information Gathering with Burp Suite
+
+#### Burp Suite – Setup e Analisi Traffico HTTP
+
+* **Cos'è:** Web proxy utilizzato per intercettare, analizzare e modificare il traffico HTTP/HTTPS tra browser e server (la versione **Pro** include anche uno scanner attivo di vulnerabilità).
+* **Configurazione Proxy (Firefox):**
+  1. Avviare Burp Suite con un _Temporary project_.
+  2. Su Firefox: _Settings > Network Settings_ → impostare **Manual proxy configuration** su `localhost` porta `8080` e spuntare _Use this proxy server for all protocols_.
+  3. Visitare `http://burp` (o `https://burp`), scaricare il **CA Certificate** e importarlo su Firefox (_Settings > Privacy & Security > View Certificates > Authorities > Import_) per evitare errori TLS/HTTPS.
+* **Utilizzo e Analisi:**
+  * **Proxy > Intercept:** blocca le richieste in uscita permettendo di inoltrarle (_Forward_), scartarle o alterarle (es. cambio metodo da `GET` a `POST`).
+  * **Target:** mostra l'albero delle risorse, chiamate API e domini di terze parti contattati.
+  * **Information Disclosure:** l'analisi degli header di risposta (es. nomi di server interni o tecnologie) può costituire un finding _Informational / Low_ in fase di assessment.
+
+## Google Fu
+
+È fondamentale essere bravi nel cercare su Google, nel mondo dell'IT.
+
+Importante ed utile saper utilizzare la sintassi di Google (cercare Google Search Syntax):
+
+[https://ahrefs.com/blog/google-advanced-search-operators/](https://ahrefs.com/blog/google-advanced-search-operators/)
+
+* Site:tesla.com per cercare solo siti da tesla.com
+* Site:tesla.com -www per dire che vogliamo rimuovere tutto ciò che appartiene a [www.tesla.com](http://www.tesla.com)
+* Site:tesla.com -www -ir per rimuovere i due sottodomini indicati da -
+* Site:tesla.com filetype:docx per cercare i file docx nei domini di tesla.com (o pdf o xlsx o csv al posto di docx)
+* In questo caso stiamo cercando dei file sensibili della compagnia. File interni che contengono informazioni.
