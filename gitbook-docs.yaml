@@ -50,6 +50,5 @@ site:
           title: Penetration Testing
           path: penetration-testing
           default: true
-          draft: true
           content:
             directory: ./penetration-testing
