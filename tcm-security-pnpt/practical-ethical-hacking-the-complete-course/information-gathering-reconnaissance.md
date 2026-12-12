@@ -97,3 +97,12 @@ Importante ed utile saper utilizzare la sintassi di Google (cercare Google Searc
 * Site:tesla.com -www -ir per rimuovere i due sottodomini indicati da -
 * Site:tesla.com filetype:docx per cercare i file docx nei domini di tesla.com (o pdf o xlsx o csv al posto di docx)
 * In questo caso stiamo cercando dei file sensibili della compagnia. File interni che contengono informazioni.
+
+## OSINT – Ricognizione Passiva sui Social Media
+
+* **Obiettivo:** raccogliere informazioni interne sull'organizzazione target senza interagire direttamente con la sua infrastruttura.
+* **Fonti principali:** **LinkedIn** e **Twitter / X**.
+* **Informazioni ricercate:**
+  * **Dettagli visivi / fisici:** foto pubblicate dai dipendenti che mostrano badge aziendali, postazioni di lavoro, scrivanie, schermi o ambienti interni.
+  * **Personale e organigramma:** individuazione dei dipendenti dell'azienda target, estratti anche tramite script di scraping per creare liste di utenti/nomi su file (utili per successive fasi di password spraying o phishing).
+* **Next Step:** completata la raccolta passiva, si passa alla fase attiva di **Scanning & Enumeration**\[cite: 2].
